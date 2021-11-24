@@ -1,5 +1,5 @@
 ### Tools for searching files anywhere (fast)
-- Everything https://www.voidtools.com/
+- Everything https://www.voidtools.com/ (but takes long time to start, maybe if indexing is turned off)
 
 ### Tools to search string from files
 * https://github.com/stefankueng/grepWin
