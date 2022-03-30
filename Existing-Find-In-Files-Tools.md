@@ -4,6 +4,7 @@
 ### Tools to search string from files
 * https://github.com/stefankueng/grepWin
 * http://toolscode.com/findinfiles/index.html
+* https://github.com/TautvydasZilys/FileSystemSearch
 
 ----------------
 grepWin:<br>
